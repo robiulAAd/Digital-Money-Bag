@@ -180,7 +180,7 @@ public class DatabaseHelper extends SQLiteOpenHelper {
     }
 /////==================================================
 
-    public void updateTransaction(String table, int id, double amount, String reason) {
+    public void updateTransaction (String table, int id, double amount, String reason) {
         SQLiteDatabase db = this.getWritableDatabase();
         ContentValues values = new ContentValues();
         values.put("amount", amount);
